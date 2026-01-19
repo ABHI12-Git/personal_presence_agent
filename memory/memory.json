@@ -1,0 +1,45 @@
+{
+    "history": [
+        {
+            "type": "message",
+            "input": "Hello, are you available for a call?",
+            "reply": "I am currently in focus mode. Can we scheduled a time later today?"
+        },
+        {
+            "type": "meeting",
+            "id": "Sync-Project-Alpha",
+            "status": "logged"
+        },
+        {
+            "type": "message",
+            "input": "Hello, are you available for a call?",
+            "reply": "I am currently in focus mode. Can we scheduled a time later today?"
+        },
+        {
+            "type": "meeting",
+            "id": "Sync-Project-Alpha",
+            "status": "logged"
+        },
+        {
+            "type": "message",
+            "input": "Hello, are you available for a call?",
+            "reply": "I am currently in focus mode. Can we scheduled a time later today?"
+        },
+        {
+            "type": "meeting",
+            "id": "Sync-Project-Alpha",
+            "status": "logged"
+        },
+        {
+            "type": "message",
+            "input": "Hello, are you available for a call?",
+            "reply": "I am currently in focus mode. Can we scheduled a time later today?"
+        },
+        {
+            "type": "meeting",
+            "id": "Sync-Project-Alpha",
+            "status": "logged"
+        }
+    ],
+    "context": {}
+}
